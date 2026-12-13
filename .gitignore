@@ -1,0 +1,11 @@
+build/
+*.pdb
+*.obj
+*.exp
+*.o
+dist/AutoStart.ini
+dist/AutoStart.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
